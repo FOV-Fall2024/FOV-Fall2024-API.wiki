@@ -32,7 +32,7 @@ This project is a comprehensive Restaurant Management System built using ASP.NET
 
 ### Manager of Branch
 - **`/branch/{branchId}/user`** - Manage branch-specific users (Create, Read, Update, Delete).
- - **`GET /branch/{branchId}/table/{tableId}`** - Retrieve details of a specific table in the branch.
+  - **`GET /branch/{branchId}/table/{tableId}`** - Retrieve details of a specific table in the branch.
   - **`POST /branch/{branchId}/table`** - Create a new table in the branch.
   - **`PUT /branch/{branchId}/table/{tableId}`** - Update details of a specific table in the branch.
   - **`DELETE /branch/{branchId}/table/{tableId}`** - Delete a specific table from the branch.
