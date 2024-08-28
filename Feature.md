@@ -14,23 +14,71 @@ This project is a comprehensive Restaurant Management System built using ASP.NET
 
 ## Endpoints
 
-### Default
+### Authorize
 - **`/login`** - User login.
+- **`/login`** - Employee login.
 - **`/logout`** - User logout.
+- **`/forgetPassword`** .
+- **`/loginGoogle`** - User login by google.
+- **`/loginFacebook`** - User login by facebook.
 
 ### Admin
 - **`/branch`** - Manage restaurant branches (Create, Read, Update, Delete).
+  - **`GET /
+  - **`POST /{id}/inactive
+  - **`POST /{id}/active
+  - **`GET /{id}
 - **`/users`** - Manage users (Create, Read, Update, Delete).
+  - **`GET 
+  - **`POST /{id}/inactive
+  - **`POST /{id}/active
+  - **`GET /{id} 
+- **`/employees`** - Manage employees (Create, Read, Update, Delete).
+  - **`GET
+  - **`POST
+  - **`PUT /{id}
+  - **`POST /{id}/inactive
+  - **`POST /{id}/active
+  - **`GET /{id}
 - **`/categories`** - Manage food categories (Create, Read, Update, Delete).
-- **`/food`** - Manage food products (Create, Read, Update, Delete).
-- **`/ingredient`** - Manage ingredients (Create, Read, Update, Delete).
+  - **`GET
+  - **`POST /parent
+  - **`POST /child
+  - **`PUT /{id}
+  - **`DELETE /{id}
+  - **`GET /{id}
+- **`/food`** - Manage food general products (Create, Read, Update, Delete).
+  - **`GET
+  - **`POST
+  - **`PUT /{id}
+  - **`POST /{id}/inactive
+  - **`POST /{id}/active
+  - **`GET /{id}
+- **`/ingredient`** - Manage ingredients general (Create, Read, Update, Delete).
+  - **`GET
+  - **`POST
+  - **`PUT /{id}
+  - **`POST /{id}/inactive
+  - **`POST /{id}/active
+  - **`GET /{id}
 - **`/attendance`** - Record attendance (Create, Read).
+  - **`GET
+  - **`POST 
+  - **`GET /{id}
 - **`/schedule`** - Manage work schedules (Create, Read).
+  - **`GET
+  - **`GET /{id}
 - **`/shift`** - Manage shifts (Create, Read, Update, Delete).
+  - **`GET
+  - **`PUT /{id}
+  - **`GET /{id}
 - **`/feedback`** - View customer feedback (Read).
+  - **`GET
+  - **`GET /{id}
 - **`/statistic`** - View overall statistics (Read).
+  - **`GET
 
-### Manager of Branch
+### Manager of Branch ( Manager)
 - **`/branch/{branchId}/user`** - Manage branch-specific users (Create, Read, Update, Delete).
   - **`GET /branch/{branchId}/table/{tableId}`** - Retrieve details of a specific table in the branch.
   - **`POST /branch/{branchId}/table`** - Create a new table in the branch.
@@ -45,17 +93,23 @@ This project is a comprehensive Restaurant Management System built using ASP.NET
 - **`/branch/{branchId}/attendance`** - Manage branch-specific attendance records (Create, Read).
 - **`/branch/{branchId}/statistics`** - View branch-specific statistics.
 - **`/branch/{branchId}/feedbacks`** - View feedback specific to the branch.
+- **`/combos`** -  Combo Manager (Read).
 
 ### Customer
 - **`/register`** - Register a new customer account.
 - **`/order`** - Manage customer orders (Create, Read, Update, Delete).
-- **`/order/{orderId}/payment`** - Process payment for an order.
-- **`/member-points`** - Manage customer loyalty points.
-- **`/feedback`** - Submit feedback.
-- **`/rating`** - Rate food and services.
+- **`/order/{ordered}/payment`** - Process payment for an order.
+- **`/member-points`** - Manage customer loyalty points. ???
+
+- **`/feedback and rating`** - Submit feedback.
+  - **`GET
+  - **`POST
+  - **`PUT /{id}
+  - **`GET /{id}
 
 ### Staff
 - **`/order`** - View customer orders (Read).
+
 - **`/attendance`** - Record staff attendance.
 
 ## Real-Time Chat
