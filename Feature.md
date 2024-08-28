@@ -32,6 +32,7 @@ This project is a comprehensive Restaurant Management System built using ASP.NET
 
 ### Manager of Branch
 - **`/branch/{branchId}/user`** - Manage branch-specific users (Create, Read, Update, Delete).
+- ***` hihi
 - **`/branch/{branchId}/table/{tableId}`** - Manage tables in the branch, including QR code integration (Create, Read, Update, Delete).
 - **`/branch/{branchId}/schedule/{userId}/attendance`** - Manage and record attendance for users with QR code scanning (Create, Read).
 - **`/branch/{branchId}/category`** - Manage branch-specific categories (Create, Read, Update, Delete).
