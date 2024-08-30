@@ -15,12 +15,14 @@ This project is a comprehensive Restaurant Management System built using ASP.NET
 ## Endpoints
 
 ### Authorize
-- **`/login`** - User login.
-- **`/login`** - Employee login.
-- **`/logout`** - User logout.
-- **`/forgetPassword`** .
-- **`/loginGoogle`** - User login by google.
-- **`/loginFacebook`** - User login by facebook.
+- [x] **`/login`** - User login. (Finished)
+- [x] **`/login`** - Employee login. (Finished)
+- [x] **`/profile`** - View profile. (Finished)
+- [x] **`/edit`** - Edit profile by user. (Finished)
+- [x] **`/logout`** - User logout. (Finished)
+- [ ] **`/forgetPassword`** - Reset password. (TODO)
+- [x] **`/loginGoogle`** - User login via Google. (Finished)
+- [ ] **`/loginFacebook`** - User login via Facebook. (In Progress)
 
 ### Admin
 - **`/branch`** - Manage restaurant branches (Create, Read, Update, Delete).
